@@ -1,0 +1,11 @@
+{
+  "harvest_token": "YOUR_HARVEST_PERSONAL_ACCESS_TOKEN",
+  "harvest_account_id": "YOUR_HARVEST_ACCOUNT_ID",
+  "harvest_client_id": "YOUR_HARVEST_CLIENT_ID",
+  "client_name": "Acme Corp",
+
+  "hourly_rate": 150.00,
+
+  "google_service_account_json": "service_account.json",
+  "google_spreadsheet_id": "YOUR_GOOGLE_SPREADSHEET_ID"
+}
